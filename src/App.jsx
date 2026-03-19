@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Plus, Trash2, Search, Loader2, MessageSquare, BookOpen, BrainCircuit } from 'lucide-react';
 
-const API_BASE ="https://multivector-kufoj21jt-ag3617502-5064s-projects.vercel.app/api";
+const API_BASE = "https://multivector-be.vercel.app/api";
 
 function App() {
   const [chats, setChats] = useState([]);
